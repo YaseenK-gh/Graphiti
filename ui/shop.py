@@ -17,11 +17,12 @@ from ui.widgets.pixel import draw_bitmap, draw_block
 
 TAB_NAMES = {CURSOR: "CURSOR", VERTEX: "VERTEX"}
 KIND_WORDS = {CURSOR: "cursor", VERTEX: "vertex icon"}
-COLUMNS = 4
+COLUMNS = 5
 PREVIEW_BOX = 72
 PREVIEW_COLOR = PALETTE[4]
 PREVIEW_COLORS = {"heart": PALETTE[0], "bow": PALETTE[6], "pokeball": PALETTE[0],
-                  "star": PALETTE[2], "block": PALETTE[2]}
+                  "star": PALETTE[2], "block": PALETTE[2], "cat": PALETTE[1],
+                  "smiley": PALETTE[2]}
 ARROW = ["#.......", "##......", "###.....", "####....", "#####...", "######..", "#######.",
          "########", "#####...", "##.##...", "#..##...", "....##..", "....##.."]
 

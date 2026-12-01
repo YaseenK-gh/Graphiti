@@ -38,8 +38,10 @@ CATALOG: List[Accessory] = [
     Accessory("bow", VERTEX, "BOW", 60000),
     Accessory("star", VERTEX, "STAR", 90000),
     Accessory("block", VERTEX, "BLOCK", 120000),
+    Accessory("cat", VERTEX, "CAT", 120000),
     Accessory("ghost", VERTEX, "GHOST", 150000),
     Accessory("pokeball", VERTEX, "POKEBALL", 200000),
+    Accessory("smiley", VERTEX, "SMILEY", 200000),
 ]
 
 

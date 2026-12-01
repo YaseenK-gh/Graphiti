@@ -58,9 +58,16 @@ def set_vertex_icon(item_id: str):
     _state["vertex"] = item_id if source_image(VERTEX, item_id) is not None else DEFAULT
 
 
+def _cells(source: QImage) -> int:
+    width, height = source.width(), source.height()
+    if width >= height * 3 // 2:
+        return max(height, width * 4 // 5)
+    return max(width, height)
+
+
 def icon_scale(item_id: str, radius: float) -> int:
     source = source_image(VERTEX, item_id)
-    cells = max(source.width(), source.height())
+    cells = _cells(source)
     return max(1, int(2 * radius * ICON_FILL_RATIO / cells + 0.4))
 
 
@@ -145,7 +152,7 @@ def preview_pixmap(kind: str, item_id: str, box: int, fill: str) -> Optional[QPi
     source = source_image(kind, item_id)
     if source is None:
         return None
-    scale = max(1, box // max(source.width(), source.height()))
+    scale = max(1, box // _cells(source))
     if kind == VERTEX:
         return vertex_pixmap(item_id, QColor(fill).name(), scale)
     return _scaled(source, scale)

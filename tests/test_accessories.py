@@ -22,6 +22,7 @@ from tests.test_ui_flow import UITestCase, pump
 PRICES = {
     (VERTEX, "heart"): 45000, (VERTEX, "bow"): 60000, (VERTEX, "star"): 90000,
     (VERTEX, "block"): 120000, (VERTEX, "ghost"): 150000, (VERTEX, "pokeball"): 200000,
+    (VERTEX, "cat"): 120000, (VERTEX, "smiley"): 200000,
     (CURSOR, "hand"): 45000, (CURSOR, "sparkle"): 60000, (CURSOR, "pin"): 90000,
     (CURSOR, "lollipop"): 120000, (CURSOR, "pizza"): 150000, (CURSOR, "sword"): 200000,
 }
@@ -202,9 +203,9 @@ class TestAccessoriesShop(UITestCase):
 
     def test_shop_shows_each_vertex_icon_in_its_own_color(self):
         self.assertEqual({name: PALETTE.index(color) for name, color in PREVIEW_COLORS.items()},
-                         {"heart": 0, "bow": 6, "pokeball": 0, "star": 2, "block": 2})
-        self.assertEqual((PALETTE_NAMES[0], PALETTE_NAMES[6], PALETTE_NAMES[2]),
-                         ("RED", "MAGENTA", "YELLOW"))
+                         {"heart": 0, "bow": 6, "pokeball": 0, "star": 2, "block": 2, "cat": 1, "smiley": 2})
+        self.assertEqual((PALETTE_NAMES[0], PALETTE_NAMES[6], PALETTE_NAMES[2], PALETTE_NAMES[1]),
+                         ("RED", "MAGENTA", "YELLOW", "ORANGE"))
         self.assertNotIn("ghost", PREVIEW_COLORS)
         self.open_shop().grab()
 
