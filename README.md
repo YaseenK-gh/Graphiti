@@ -2,6 +2,8 @@
 
 A pixel-style puzzle game about graphs. Color them, untangle them, or race your friends at both.
 
+**[Play Graphiti in your browser](https://yaseenk-gh.github.io/Graphiti/)** on a computer or a phone. Nothing to download.
+
 ![Coloring a graph](docs/screenshots/coloring.png)
 
 ## What you do
@@ -23,6 +25,8 @@ A pixel-style puzzle game about graphs. Color them, untangle them, or race your 
 Everything else (controls, scoring, skip penalties) is explained in the in-game **GUIDE**.
 
 ## Play
+
+**In your browser:** open [yaseenk-gh.github.io/Graphiti](https://yaseenk-gh.github.io/Graphiti/). Your scores and accessories are saved in that browser.
 
 **Windows:** download `Graphiti.exe` from the [latest release](https://github.com/YaseenK-gh/Graphiti/releases/latest) and run it. Nothing to install.
 
